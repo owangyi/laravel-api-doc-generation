@@ -1,0 +1,12 @@
+{
+  "name": "api-doc-frontend",
+  "version": "1.0.0",
+  "description": "Frontend TypeScript type generation from Laravel API",
+  "scripts": {
+    "codegen:api": "openapi-typescript http://localhost:8000/docs/api.json -o src/types/api.d.ts"
+  },
+  "devDependencies": {
+    "openapi-typescript": "^7.4.4"
+  }
+}
+
